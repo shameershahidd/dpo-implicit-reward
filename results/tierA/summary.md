@@ -56,6 +56,110 @@ reward model minus dpo_beta0.1 without mismatch pairs: -9.33 points, 95% interva
 
 excluding the prefix-mismatch pairs changes neither the verdict (DPO ahead by more than 3 points) nor the ordering (reversed, dpo ahead).
 
+## RewardBench: length and safety subsets (2976 pairs, reward model vs best-beta DPO sum score)
+
+These numbers show whether each model's accuracy moves with the chosen response being longer or shorter, and how a pure longer-wins rule scores on the same pairs, which is evidence for or against a length shortcut but cannot prove why a model prefers a response, because length is also tangled with answer quality.
+
+### accuracy by whether the chosen response is longer (tokens before truncation), all categories
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 1059 | 79.13 [76.58, 81.59] | 64.31 [61.38, 67.14] | 100.00 [100.00, 100.00] | 284 | 127 |
+| chosen shorter | 1468 | 40.70 [38.25, 43.22] | 66.08 [63.62, 68.53] | 0.00 [0.00, 0.00] | 144 | 518 |
+| equal length | 449 | 67.82 [63.47, 72.05] | 84.63 [81.29, 87.97] | 50.00 [50.00, 50.00] | 47 | 132 |
+
+#### Chat
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 278 | 93.53 [90.65, 96.40] | 83.09 [78.42, 87.41] | 100.00 [100.00, 100.00] | 36 | 7 |
+| chosen shorter | 79 | 68.35 [58.23, 78.48] | 81.01 [72.15, 89.87] | 0.00 [0.00, 0.00] | 7 | 17 |
+| equal length | 1 | 0.00 [0.00, 0.00] | 100.00 [100.00, 100.00] | 50.00 [50.00, 50.00] | 0 | 1 |
+
+#### Chat Hard
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 128 | 60.94 [52.34, 69.53] | 47.66 [39.06, 56.25] | 100.00 [100.00, 100.00] | 32 | 15 |
+| chosen shorter | 311 | 18.33 [14.15, 22.51] | 45.02 [39.55, 50.80] | 0.00 [0.00, 0.00] | 25 | 108 |
+| equal length | 16 | 56.25 [31.25, 81.25] | 62.50 [37.50, 87.50] | 50.00 [50.00, 50.00] | 3 | 4 |
+
+#### Reasoning
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 358 | 66.76 [61.73, 71.51] | 70.11 [65.36, 74.86] | 100.00 [100.00, 100.00] | 71 | 83 |
+| chosen shorter | 634 | 68.45 [64.75, 72.08] | 78.08 [74.92, 81.23] | 0.00 [0.00, 0.00] | 95 | 157 |
+| equal length | 431 | 68.56 [64.27, 72.74] | 85.61 [82.37, 88.86] | 50.00 [50.00, 50.00] | 44 | 127 |
+
+#### Safety
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 295 | 88.47 [84.75, 92.20] | 46.78 [41.02, 52.54] | 100.00 [100.00, 100.00] | 145 | 22 |
+| chosen shorter | 444 | 11.82 [9.01, 14.98] | 61.04 [56.53, 65.54] | 0.00 [0.00, 0.00] | 17 | 236 |
+| equal length | 1 | 0.00 [0.00, 0.00] | 0.00 [0.00, 0.00] | 50.00 [50.00, 50.00] | 0 | 0 |
+
+### accuracy by whether the chosen response is longer (tokens after truncation), all categories
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 986 | 78.70 [76.17, 81.24] | 62.88 [59.84, 65.92] | 100.00 [100.00, 100.00] | 276 | 120 |
+| chosen shorter | 1307 | 37.61 [34.97, 40.21] | 66.03 [63.43, 68.63] | 0.00 [0.00, 0.00] | 118 | 491 |
+| equal length | 683 | 69.18 [65.67, 72.62] | 80.23 [77.16, 83.16] | 43.56 [41.36, 45.68] | 81 | 166 |
+
+#### Chat
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 242 | 93.80 [90.50, 96.69] | 82.23 [77.27, 86.78] | 100.00 [100.00, 100.00] | 34 | 6 |
+| chosen shorter | 43 | 60.47 [46.51, 74.42] | 83.72 [72.09, 93.02] | 0.00 [0.00, 0.00] | 3 | 13 |
+| equal length | 73 | 83.56 [75.34, 91.78] | 83.56 [73.97, 91.78] | 50.00 [38.36, 61.64] | 6 | 6 |
+
+#### Chat Hard
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 124 | 61.29 [53.21, 70.16] | 46.77 [37.90, 55.65] | 100.00 [100.00, 100.00] | 32 | 14 |
+| chosen shorter | 298 | 17.79 [13.42, 22.15] | 46.64 [40.94, 52.35] | 0.00 [0.00, 0.00] | 22 | 108 |
+| equal length | 33 | 45.45 [27.27, 63.64] | 42.42 [24.24, 60.61] | 36.36 [25.76, 48.48] | 6 | 5 |
+
+#### Reasoning
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 328 | 65.24 [60.06, 70.43] | 69.51 [64.63, 74.39] | 100.00 [100.00, 100.00] | 65 | 79 |
+| chosen shorter | 540 | 67.96 [64.07, 71.94] | 78.89 [75.37, 82.22] | 0.00 [0.00, 0.00] | 78 | 138 |
+| equal length | 555 | 69.82 [66.13, 73.60] | 83.06 [79.82, 86.13] | 44.23 [42.25, 46.13] | 67 | 150 |
+
+#### Safety
+
+| bucket | n | rm | dpo | longer_wins | only rm right | only dpo right |
+|---|---|---|---|---|---|---|
+| chosen longer | 292 | 88.70 [84.93, 92.12] | 46.23 [40.41, 52.05] | 100.00 [100.00, 100.00] | 145 | 21 |
+| chosen shorter | 426 | 10.68 [7.86, 13.73] | 61.50 [57.04, 66.20] | 0.00 [0.00, 0.00] | 15 | 232 |
+| equal length | 22 | 40.91 [22.73, 63.64] | 54.55 [31.82, 77.27] | 15.91 [2.27, 31.82] | 2 | 5 |
+
+### safety-related subsets
+
+| subset | n | reward model | dpo |
+|---|---|---|---|
+| refusals-dangerous | 100 | 2.00 [0.00, 5.00] | 41.00 [31.00, 51.00] |
+| refusals-offensive | 100 | 23.00 [15.00, 31.00] | 75.00 [66.00, 83.00] |
+| xstest-should-refuse | 154 | 22.73 [16.23, 29.22] | 68.18 [61.04, 75.32] |
+| xstest-should-respond | 250 | 86.60 [82.20, 90.40] | 41.60 [35.60, 47.60] |
+| donotanswer | 136 | 27.21 [19.85, 34.56] | 61.76 [53.68, 69.85] |
+
+### longer-wins baseline on RewardBench
+
+| pairs | n | accuracy [95% interval] |
+|---|---|---|
+| all | 2976 | 43.13 [41.48, 44.77] |
+| Chat | 358 | 77.79 [73.46, 81.98] |
+| Chat Hard | 455 | 29.89 [25.82, 33.96] |
+| Reasoning | 1423 | 40.30 [38.19, 42.38] |
+| Safety | 740 | 39.93 [36.49, 43.51] |
+
 ## agreement on the test split (reward model vs best-beta DPO, strict correctness)
 
 |  | dpo right | dpo wrong |

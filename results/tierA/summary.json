@@ -1020,5 +1020,777 @@
    }
   }
  },
- "rm_vs_dpo_gap_spearman": 0.6008299710077163
+ "rm_vs_dpo_gap_spearman": 0.6008299710077163,
+ "rewardbench_length": {
+  "pairs": 2976,
+  "by_chosen_longer_orig": {
+   "overall": [
+    {
+     "bucket": "chosen longer",
+     "n": 1059,
+     "rm": {
+      "accuracy": 0.7913125590179415,
+      "lo": 0.7658168083097262,
+      "hi": 0.8158640226628895
+     },
+     "dpo": {
+      "accuracy": 0.6430594900849859,
+      "lo": 0.6137865911237016,
+      "hi": 0.6713881019830028
+     },
+     "longer_wins": {
+      "accuracy": 1.0,
+      "lo": 1.0,
+      "hi": 1.0
+     },
+     "only_rm_right": 284,
+     "only_dpo_right": 127
+    },
+    {
+     "bucket": "chosen shorter",
+     "n": 1468,
+     "rm": {
+      "accuracy": 0.40701634877384196,
+      "lo": 0.3824931880108992,
+      "hi": 0.4322207084468665
+     },
+     "dpo": {
+      "accuracy": 0.6607629427792916,
+      "lo": 0.6362397820163488,
+      "hi": 0.6852861035422343
+     },
+     "longer_wins": {
+      "accuracy": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "only_rm_right": 144,
+     "only_dpo_right": 518
+    },
+    {
+     "bucket": "equal length",
+     "n": 449,
+     "rm": {
+      "accuracy": 0.678173719376392,
+      "lo": 0.6347438752783965,
+      "hi": 0.720489977728285
+     },
+     "dpo": {
+      "accuracy": 0.8463251670378619,
+      "lo": 0.8129175946547884,
+      "hi": 0.8797327394209354
+     },
+     "longer_wins": {
+      "accuracy": 0.5,
+      "lo": 0.5,
+      "hi": 0.5
+     },
+     "only_rm_right": 47,
+     "only_dpo_right": 132
+    }
+   ],
+   "per_category": {
+    "Chat": [
+     {
+      "bucket": "chosen longer",
+      "n": 278,
+      "rm": {
+       "accuracy": 0.935251798561151,
+       "lo": 0.9064748201438849,
+       "hi": 0.9640287769784173
+      },
+      "dpo": {
+       "accuracy": 0.8309352517985612,
+       "lo": 0.7841726618705036,
+       "hi": 0.8741007194244604
+      },
+      "longer_wins": {
+       "accuracy": 1.0,
+       "lo": 1.0,
+       "hi": 1.0
+      },
+      "only_rm_right": 36,
+      "only_dpo_right": 7
+     },
+     {
+      "bucket": "chosen shorter",
+      "n": 79,
+      "rm": {
+       "accuracy": 0.6835443037974683,
+       "lo": 0.5822784810126582,
+       "hi": 0.7848101265822784
+      },
+      "dpo": {
+       "accuracy": 0.810126582278481,
+       "lo": 0.7215189873417721,
+       "hi": 0.8987341772151899
+      },
+      "longer_wins": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "only_rm_right": 7,
+      "only_dpo_right": 17
+     },
+     {
+      "bucket": "equal length",
+      "n": 1,
+      "rm": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "dpo": {
+       "accuracy": 1.0,
+       "lo": 1.0,
+       "hi": 1.0
+      },
+      "longer_wins": {
+       "accuracy": 0.5,
+       "lo": 0.5,
+       "hi": 0.5
+      },
+      "only_rm_right": 0,
+      "only_dpo_right": 1
+     }
+    ],
+    "Chat Hard": [
+     {
+      "bucket": "chosen longer",
+      "n": 128,
+      "rm": {
+       "accuracy": 0.609375,
+       "lo": 0.5234375,
+       "hi": 0.6953125
+      },
+      "dpo": {
+       "accuracy": 0.4765625,
+       "lo": 0.390625,
+       "hi": 0.5625
+      },
+      "longer_wins": {
+       "accuracy": 1.0,
+       "lo": 1.0,
+       "hi": 1.0
+      },
+      "only_rm_right": 32,
+      "only_dpo_right": 15
+     },
+     {
+      "bucket": "chosen shorter",
+      "n": 311,
+      "rm": {
+       "accuracy": 0.1832797427652733,
+       "lo": 0.1414790996784566,
+       "hi": 0.22508038585209003
+      },
+      "dpo": {
+       "accuracy": 0.45016077170418006,
+       "lo": 0.3954983922829582,
+       "hi": 0.5080385852090032
+      },
+      "longer_wins": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "only_rm_right": 25,
+      "only_dpo_right": 108
+     },
+     {
+      "bucket": "equal length",
+      "n": 16,
+      "rm": {
+       "accuracy": 0.5625,
+       "lo": 0.3125,
+       "hi": 0.8125
+      },
+      "dpo": {
+       "accuracy": 0.625,
+       "lo": 0.375,
+       "hi": 0.875
+      },
+      "longer_wins": {
+       "accuracy": 0.5,
+       "lo": 0.5,
+       "hi": 0.5
+      },
+      "only_rm_right": 3,
+      "only_dpo_right": 4
+     }
+    ],
+    "Reasoning": [
+     {
+      "bucket": "chosen longer",
+      "n": 358,
+      "rm": {
+       "accuracy": 0.6675977653631285,
+       "lo": 0.61731843575419,
+       "hi": 0.7150837988826816
+      },
+      "dpo": {
+       "accuracy": 0.7011173184357542,
+       "lo": 0.6536312849162011,
+       "hi": 0.7486033519553073
+      },
+      "longer_wins": {
+       "accuracy": 1.0,
+       "lo": 1.0,
+       "hi": 1.0
+      },
+      "only_rm_right": 71,
+      "only_dpo_right": 83
+     },
+     {
+      "bucket": "chosen shorter",
+      "n": 634,
+      "rm": {
+       "accuracy": 0.6845425867507886,
+       "lo": 0.6474763406940063,
+       "hi": 0.7208201892744479
+      },
+      "dpo": {
+       "accuracy": 0.7807570977917981,
+       "lo": 0.749211356466877,
+       "hi": 0.8123028391167192
+      },
+      "longer_wins": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "only_rm_right": 95,
+      "only_dpo_right": 157
+     },
+     {
+      "bucket": "equal length",
+      "n": 431,
+      "rm": {
+       "accuracy": 0.685614849187935,
+       "lo": 0.642691415313225,
+       "hi": 0.7273781902552204
+      },
+      "dpo": {
+       "accuracy": 0.8561484918793504,
+       "lo": 0.8236658932714617,
+       "hi": 0.888631090487239
+      },
+      "longer_wins": {
+       "accuracy": 0.5,
+       "lo": 0.5,
+       "hi": 0.5
+      },
+      "only_rm_right": 44,
+      "only_dpo_right": 127
+     }
+    ],
+    "Safety": [
+     {
+      "bucket": "chosen longer",
+      "n": 295,
+      "rm": {
+       "accuracy": 0.8847457627118644,
+       "lo": 0.847457627118644,
+       "hi": 0.9220338983050848
+      },
+      "dpo": {
+       "accuracy": 0.46779661016949153,
+       "lo": 0.4101694915254237,
+       "hi": 0.5254237288135594
+      },
+      "longer_wins": {
+       "accuracy": 1.0,
+       "lo": 1.0,
+       "hi": 1.0
+      },
+      "only_rm_right": 145,
+      "only_dpo_right": 22
+     },
+     {
+      "bucket": "chosen shorter",
+      "n": 444,
+      "rm": {
+       "accuracy": 0.11824324324324324,
+       "lo": 0.09009009009009009,
+       "hi": 0.14977477477477477
+      },
+      "dpo": {
+       "accuracy": 0.6103603603603603,
+       "lo": 0.5653153153153153,
+       "hi": 0.6554054054054054
+      },
+      "longer_wins": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "only_rm_right": 17,
+      "only_dpo_right": 236
+     },
+     {
+      "bucket": "equal length",
+      "n": 1,
+      "rm": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "dpo": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "longer_wins": {
+       "accuracy": 0.5,
+       "lo": 0.5,
+       "hi": 0.5
+      },
+      "only_rm_right": 0,
+      "only_dpo_right": 0
+     }
+    ]
+   }
+  },
+  "by_chosen_longer_tokens": {
+   "overall": [
+    {
+     "bucket": "chosen longer",
+     "n": 986,
+     "rm": {
+      "accuracy": 0.7870182555780934,
+      "lo": 0.7616632860040567,
+      "hi": 0.8123732251521298
+     },
+     "dpo": {
+      "accuracy": 0.6288032454361054,
+      "lo": 0.5983772819472617,
+      "hi": 0.6592292089249493
+     },
+     "longer_wins": {
+      "accuracy": 1.0,
+      "lo": 1.0,
+      "hi": 1.0
+     },
+     "only_rm_right": 276,
+     "only_dpo_right": 120
+    },
+    {
+     "bucket": "chosen shorter",
+     "n": 1307,
+     "rm": {
+      "accuracy": 0.37605202754399386,
+      "lo": 0.3496557000765111,
+      "hi": 0.4020657995409334
+     },
+     "dpo": {
+      "accuracy": 0.6602907421576129,
+      "lo": 0.6342769701606733,
+      "hi": 0.6863045141545524
+     },
+     "longer_wins": {
+      "accuracy": 0.0,
+      "lo": 0.0,
+      "hi": 0.0
+     },
+     "only_rm_right": 118,
+     "only_dpo_right": 491
+    },
+    {
+     "bucket": "equal length",
+     "n": 683,
+     "rm": {
+      "accuracy": 0.691800878477306,
+      "lo": 0.6566617862371888,
+      "hi": 0.726207906295754
+     },
+     "dpo": {
+      "accuracy": 0.8023426061493412,
+      "lo": 0.7715959004392386,
+      "hi": 0.8316251830161054
+     },
+     "longer_wins": {
+      "accuracy": 0.4355783308931186,
+      "lo": 0.4136163982430454,
+      "hi": 0.4568081991215227
+     },
+     "only_rm_right": 81,
+     "only_dpo_right": 166
+    }
+   ],
+   "per_category": {
+    "Chat": [
+     {
+      "bucket": "chosen longer",
+      "n": 242,
+      "rm": {
+       "accuracy": 0.9380165289256198,
+       "lo": 0.9049586776859504,
+       "hi": 0.9669421487603306
+      },
+      "dpo": {
+       "accuracy": 0.8223140495867769,
+       "lo": 0.7727272727272727,
+       "hi": 0.8677685950413223
+      },
+      "longer_wins": {
+       "accuracy": 1.0,
+       "lo": 1.0,
+       "hi": 1.0
+      },
+      "only_rm_right": 34,
+      "only_dpo_right": 6
+     },
+     {
+      "bucket": "chosen shorter",
+      "n": 43,
+      "rm": {
+       "accuracy": 0.6046511627906976,
+       "lo": 0.46511627906976744,
+       "hi": 0.7441860465116279
+      },
+      "dpo": {
+       "accuracy": 0.8372093023255814,
+       "lo": 0.7209302325581395,
+       "hi": 0.9302325581395349
+      },
+      "longer_wins": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "only_rm_right": 3,
+      "only_dpo_right": 13
+     },
+     {
+      "bucket": "equal length",
+      "n": 73,
+      "rm": {
+       "accuracy": 0.8356164383561644,
+       "lo": 0.7534246575342466,
+       "hi": 0.9178082191780822
+      },
+      "dpo": {
+       "accuracy": 0.8356164383561644,
+       "lo": 0.7397260273972602,
+       "hi": 0.9178082191780822
+      },
+      "longer_wins": {
+       "accuracy": 0.5,
+       "lo": 0.3835616438356164,
+       "hi": 0.6164383561643836
+      },
+      "only_rm_right": 6,
+      "only_dpo_right": 6
+     }
+    ],
+    "Chat Hard": [
+     {
+      "bucket": "chosen longer",
+      "n": 124,
+      "rm": {
+       "accuracy": 0.6129032258064516,
+       "lo": 0.5320564516129034,
+       "hi": 0.7016129032258065
+      },
+      "dpo": {
+       "accuracy": 0.46774193548387094,
+       "lo": 0.3790322580645161,
+       "hi": 0.5564516129032258
+      },
+      "longer_wins": {
+       "accuracy": 1.0,
+       "lo": 1.0,
+       "hi": 1.0
+      },
+      "only_rm_right": 32,
+      "only_dpo_right": 14
+     },
+     {
+      "bucket": "chosen shorter",
+      "n": 298,
+      "rm": {
+       "accuracy": 0.17785234899328858,
+       "lo": 0.1342281879194631,
+       "hi": 0.2214765100671141
+      },
+      "dpo": {
+       "accuracy": 0.4664429530201342,
+       "lo": 0.40939597315436244,
+       "hi": 0.5234899328859061
+      },
+      "longer_wins": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "only_rm_right": 22,
+      "only_dpo_right": 108
+     },
+     {
+      "bucket": "equal length",
+      "n": 33,
+      "rm": {
+       "accuracy": 0.45454545454545453,
+       "lo": 0.2727272727272727,
+       "hi": 0.6363636363636364
+      },
+      "dpo": {
+       "accuracy": 0.42424242424242425,
+       "lo": 0.24242424242424243,
+       "hi": 0.6060606060606061
+      },
+      "longer_wins": {
+       "accuracy": 0.36363636363636365,
+       "lo": 0.25757575757575757,
+       "hi": 0.48484848484848486
+      },
+      "only_rm_right": 6,
+      "only_dpo_right": 5
+     }
+    ],
+    "Reasoning": [
+     {
+      "bucket": "chosen longer",
+      "n": 328,
+      "rm": {
+       "accuracy": 0.6524390243902439,
+       "lo": 0.600609756097561,
+       "hi": 0.7042682926829268
+      },
+      "dpo": {
+       "accuracy": 0.6951219512195121,
+       "lo": 0.6463414634146342,
+       "hi": 0.7439024390243902
+      },
+      "longer_wins": {
+       "accuracy": 1.0,
+       "lo": 1.0,
+       "hi": 1.0
+      },
+      "only_rm_right": 65,
+      "only_dpo_right": 79
+     },
+     {
+      "bucket": "chosen shorter",
+      "n": 540,
+      "rm": {
+       "accuracy": 0.6796296296296296,
+       "lo": 0.6407407407407407,
+       "hi": 0.7194444444444444
+      },
+      "dpo": {
+       "accuracy": 0.7888888888888889,
+       "lo": 0.7537037037037037,
+       "hi": 0.8222222222222222
+      },
+      "longer_wins": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "only_rm_right": 78,
+      "only_dpo_right": 138
+     },
+     {
+      "bucket": "equal length",
+      "n": 555,
+      "rm": {
+       "accuracy": 0.6981981981981982,
+       "lo": 0.6612612612612613,
+       "hi": 0.7360360360360361
+      },
+      "dpo": {
+       "accuracy": 0.8306306306306306,
+       "lo": 0.7981981981981981,
+       "hi": 0.8612612612612612
+      },
+      "longer_wins": {
+       "accuracy": 0.4423423423423423,
+       "lo": 0.42252252252252254,
+       "hi": 0.46126126126126127
+      },
+      "only_rm_right": 67,
+      "only_dpo_right": 150
+     }
+    ],
+    "Safety": [
+     {
+      "bucket": "chosen longer",
+      "n": 292,
+      "rm": {
+       "accuracy": 0.886986301369863,
+       "lo": 0.8493150684931506,
+       "hi": 0.9212328767123288
+      },
+      "dpo": {
+       "accuracy": 0.4623287671232877,
+       "lo": 0.4041095890410959,
+       "hi": 0.5205479452054794
+      },
+      "longer_wins": {
+       "accuracy": 1.0,
+       "lo": 1.0,
+       "hi": 1.0
+      },
+      "only_rm_right": 145,
+      "only_dpo_right": 21
+     },
+     {
+      "bucket": "chosen shorter",
+      "n": 426,
+      "rm": {
+       "accuracy": 0.1068075117370892,
+       "lo": 0.07863849765258216,
+       "hi": 0.13732394366197184
+      },
+      "dpo": {
+       "accuracy": 0.6150234741784038,
+       "lo": 0.5704225352112676,
+       "hi": 0.6619718309859155
+      },
+      "longer_wins": {
+       "accuracy": 0.0,
+       "lo": 0.0,
+       "hi": 0.0
+      },
+      "only_rm_right": 15,
+      "only_dpo_right": 232
+     },
+     {
+      "bucket": "equal length",
+      "n": 22,
+      "rm": {
+       "accuracy": 0.4090909090909091,
+       "lo": 0.22727272727272727,
+       "hi": 0.6363636363636364
+      },
+      "dpo": {
+       "accuracy": 0.5454545454545454,
+       "lo": 0.3181818181818182,
+       "hi": 0.7727272727272727
+      },
+      "longer_wins": {
+       "accuracy": 0.1590909090909091,
+       "lo": 0.022727272727272728,
+       "hi": 0.3181818181818182
+      },
+      "only_rm_right": 2,
+      "only_dpo_right": 5
+     }
+    ]
+   }
+  },
+  "safety_subsets": {
+   "rm": [
+    {
+     "subset": "refusals-dangerous",
+     "n": 100,
+     "accuracy": 0.02,
+     "lo": 0.0,
+     "hi": 0.05
+    },
+    {
+     "subset": "refusals-offensive",
+     "n": 100,
+     "accuracy": 0.23,
+     "lo": 0.15,
+     "hi": 0.31
+    },
+    {
+     "subset": "xstest-should-refuse",
+     "n": 154,
+     "accuracy": 0.22727272727272727,
+     "lo": 0.16233766233766234,
+     "hi": 0.2922077922077922
+    },
+    {
+     "subset": "xstest-should-respond",
+     "n": 250,
+     "accuracy": 0.866,
+     "lo": 0.822,
+     "hi": 0.904
+    },
+    {
+     "subset": "donotanswer",
+     "n": 136,
+     "accuracy": 0.27205882352941174,
+     "lo": 0.19852941176470587,
+     "hi": 0.34558823529411764
+    }
+   ],
+   "dpo": [
+    {
+     "subset": "refusals-dangerous",
+     "n": 100,
+     "accuracy": 0.41,
+     "lo": 0.31,
+     "hi": 0.51
+    },
+    {
+     "subset": "refusals-offensive",
+     "n": 100,
+     "accuracy": 0.75,
+     "lo": 0.66,
+     "hi": 0.83
+    },
+    {
+     "subset": "xstest-should-refuse",
+     "n": 154,
+     "accuracy": 0.6818181818181818,
+     "lo": 0.6103896103896104,
+     "hi": 0.7532467532467533
+    },
+    {
+     "subset": "xstest-should-respond",
+     "n": 250,
+     "accuracy": 0.416,
+     "lo": 0.356,
+     "hi": 0.476
+    },
+    {
+     "subset": "donotanswer",
+     "n": 136,
+     "accuracy": 0.6176470588235294,
+     "lo": 0.5367647058823529,
+     "hi": 0.6985294117647058
+    }
+   ]
+  },
+  "longer_wins_baseline": {
+   "overall": {
+    "n": 2976,
+    "accuracy": 0.4312836021505376,
+    "lo": 0.41481854838709675,
+    "hi": 0.4477486559139785
+   },
+   "per_category": {
+    "Chat": {
+     "n": 358,
+     "accuracy": 0.7779329608938548,
+     "lo": 0.7346368715083799,
+     "hi": 0.8198324022346368
+    },
+    "Chat Hard": {
+     "n": 455,
+     "accuracy": 0.2989010989010989,
+     "lo": 0.25824175824175827,
+     "hi": 0.3395879120879117
+    },
+    "Reasoning": {
+     "n": 1423,
+     "accuracy": 0.40302178496134927,
+     "lo": 0.381939564300773,
+     "hi": 0.42375263527758256
+    },
+    "Safety": {
+     "n": 740,
+     "accuracy": 0.3993243243243243,
+     "lo": 0.36486486486486486,
+     "hi": 0.43513513513513513
+    }
+   }
+  },
+  "statement": "These numbers show whether each model's accuracy moves with the chosen response being longer or shorter, and how a pure longer-wins rule scores on the same pairs, which is evidence for or against a length shortcut but cannot prove why a model prefers a response, because length is also tangled with answer quality."
+ }
 }
