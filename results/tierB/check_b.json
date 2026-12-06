@@ -1,0 +1,30 @@
+{
+ "rm_lr0.0002_seed42": {
+  "trainer_val_accuracy": 0.806,
+  "our_strict_val_accuracy": 0.806,
+  "difference": 0.0,
+  "tolerance": 0.01,
+  "ok": true
+ },
+ "dpo_beta0.05_lr0.0001_seed42": {
+  "trainer_val_accuracy": 0.756,
+  "our_strict_val_accuracy": 0.754,
+  "difference": -0.0020000000000000018,
+  "tolerance": 0.01,
+  "ok": true
+ },
+ "dpo_beta0.1_lr0.0001_seed42": {
+  "trainer_val_accuracy": 0.77,
+  "our_strict_val_accuracy": 0.77,
+  "difference": 0.0,
+  "tolerance": 0.01,
+  "ok": true
+ },
+ "dpo_beta0.5_lr0.0001_seed42": {
+  "trainer_val_accuracy": 0.75,
+  "our_strict_val_accuracy": 0.75,
+  "difference": 0.0,
+  "tolerance": 0.01,
+  "ok": true
+ }
+}

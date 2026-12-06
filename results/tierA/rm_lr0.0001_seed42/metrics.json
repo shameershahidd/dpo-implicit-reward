@@ -1,0 +1,32 @@
+{
+ "method": "rm",
+ "tier": "tierA",
+ "lr": 0.0001,
+ "seed": 42,
+ "n_train": 2000,
+ "n_val": 500,
+ "max_length": 402,
+ "trainable_params": 8799104,
+ "total_params": 502832768,
+ "dropout_probabilities": [],
+ "val_accuracy": 0.746,
+ "last_logged_train_loss": 0.4821003913879395,
+ "mean_train_loss": 0.6015630970001221,
+ "steps": 125,
+ "seconds_per_step": 3.4146837825775145,
+ "total_minutes": 7.818452914555867,
+ "peak_gpu_memory_gb": 2.451800576,
+ "val_metrics": {
+  "eval_loss": 0.5392128825187683,
+  "eval_runtime": 27.6947,
+  "eval_samples_per_second": 18.054,
+  "eval_steps_per_second": 9.027,
+  "eval_num_tokens": 800521.0,
+  "eval_min_reward": 0.8827136306762695,
+  "eval_mean_reward": 2.560611391067505,
+  "eval_max_reward": 4.15203125,
+  "eval_accuracy": 0.746,
+  "eval_margin": 1.0455639305114746,
+  "epoch": 1.0
+ }
+}

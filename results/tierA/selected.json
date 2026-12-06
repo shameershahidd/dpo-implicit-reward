@@ -1,0 +1,54 @@
+{
+ "rm": {
+  "lr": 0.0002,
+  "run_dir": "results/tierA/rm_lr0.0002_seed42",
+  "val_accuracy": 0.75,
+  "candidates": [
+   {
+    "lr": 0.0001,
+    "val_accuracy": 0.746,
+    "run_dir": "results/tierA/rm_lr0.0001_seed42",
+    "status": "ok"
+   },
+   {
+    "lr": 0.0002,
+    "val_accuracy": 0.75,
+    "run_dir": "results/tierA/rm_lr0.0002_seed42",
+    "status": "ok"
+   },
+   {
+    "lr": 5e-05,
+    "val_accuracy": 0.728,
+    "run_dir": "results/tierA/rm_lr5e-05_seed42",
+    "status": "ok"
+   }
+  ]
+ },
+ "dpo": {
+  "lr": 5e-05,
+  "run_dir": "results/tierA/dpo_beta0.1_lr5e-05_seed42",
+  "val_accuracy": 0.746,
+  "candidates": [
+   {
+    "lr": 0.0001,
+    "val_accuracy": 0.736,
+    "run_dir": "results/tierA/dpo_beta0.1_lr0.0001_seed42",
+    "status": "ok"
+   },
+   {
+    "lr": 2e-05,
+    "val_accuracy": 0.734,
+    "run_dir": "results/tierA/dpo_beta0.1_lr2e-05_seed42",
+    "status": "ok"
+   },
+   {
+    "lr": 5e-05,
+    "val_accuracy": 0.746,
+    "run_dir": "results/tierA/dpo_beta0.1_lr5e-05_seed42",
+    "status": "ok"
+   }
+  ],
+  "selected_at_beta": 0.1
+ },
+ "rule": "highest val_accuracy in metrics.json (strict, as reported by the trainer), ties go to the smaller learning rate, test is never used"
+}
