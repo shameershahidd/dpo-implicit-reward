@@ -2,7 +2,7 @@
 
 Does the DPO implicit reward, beta * [log pi_theta(y|x) - log pi_ref(y|x)], rank held-out preference pairs as well as an explicit reward model trained on the same data and backbone?
 
-CIS 4930 Generative AI, University of South Florida, Fall 2026. Individual final project by Shameer Sheikh. The report has the full write-up.
+CIS 4930, Generative AI, Final Project by Shameer
 
 ## Setup
 
