@@ -27,7 +27,7 @@ def read_candidates(tier_dir, prefix, seed, beta=None):
             metrics = json.load(f)
         if beta is not None and metrics.get("beta") != beta:
             continue
-        # a candidate is dropped only for a NaN loss
+        # a candidate is dropped only for a nan loss
         values = (metrics["val_accuracy"], metrics["last_logged_train_loss"], metrics["mean_train_loss"])
         if any(v is None or math.isnan(v) for v in values):
             status = "dropped: NaN loss or accuracy"

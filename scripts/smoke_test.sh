@@ -24,5 +24,5 @@ $PYTHON src/score.py --config $CONFIG --run_dir "$RM" --splits val
 $PYTHON src/score.py --config $CONFIG --run_dir "$DPO" --splits val
 $PYTHON src/stats.py --split test --a "$RM" --b "$DPO" --extra results/smoke/baseline_longer results/smoke/baseline_random
 
-# correctness checks: zero reward at initialization, our accuracy against the trainer's, our scorer against the trainer's forward pass, same data order
+# correctness checks: zero reward at initialization, our scorer against the trainer's, and the same data order
 $PYTHON -m pytest -q -s tests

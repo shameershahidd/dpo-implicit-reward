@@ -74,7 +74,7 @@ def write_env_json(run_dir, cfg, seed):
 
 def make_lora_config(task_type):
     # one lora recipe for both methods, only the task type differs
-    # lora_dropout is 0.0 because TRL zeroes every dropout layer in both trainers anyway, so an earlier 0.05 never did anything
+    # lora_dropout is 0.0 because trl zeroes every dropout layer in both trainers anyway, so an earlier 0.05 never did anything
     return LoraConfig(
         r=16, lora_alpha=32, lora_dropout=0.0, task_type=task_type,
         target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "gate_proj", "up_proj", "down_proj"],

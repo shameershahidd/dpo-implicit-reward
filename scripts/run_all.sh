@@ -8,7 +8,7 @@ CONFIG=configs/$TIER.yaml
 PYTHON=${PYTHON:-python}
 
 # three learning rates for each method, so the baseline is tuned as much as dpo
-# the DPO learning rate is tuned only at beta 0.1 and reused for the other betas, a full grid per beta would triple the cost
+# the dpo learning rate is tuned only at beta 0.1 and reused for the other betas, a full grid per beta would triple the cost
 RM_LRS=${RM_LRS:-"5e-5 1e-4 2e-4"}
 DPO_LRS=${DPO_LRS:-"2e-5 5e-5 1e-4"}
 BETAS=${BETAS:-"0.05 0.1 0.5"}

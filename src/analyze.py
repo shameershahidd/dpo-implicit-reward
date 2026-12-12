@@ -4,7 +4,7 @@
 # - the dpo learning rate was tuned only at beta 0.1 and reused for the other betas, so beta 0.05 and 0.5 may be slightly handicapped
 # two conventions to keep apart:
 # - the agreement matrix is binary, so there a tie counts as wrong (strict correctness), while every accuracy number counts a tie as 0.5
-# - the section average is the plain mean of the four per-category accuracies, it is NOT the official RewardBench score
+# - the section average is the plain mean of the four per-category accuracies, it is not the official reward-bench score
 import argparse
 import json
 import os

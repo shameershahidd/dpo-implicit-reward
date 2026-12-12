@@ -20,7 +20,7 @@ def accuracy(score_chosen, score_rejected):
     return {
         "n": len(c),
         "accuracy": float(correctness(c, r).mean()),
-        # TRL reports this one: a tie counts as wrong
+        # trl reports this one: a tie counts as wrong
         "strict_accuracy": float((c > r).mean()),
         "ties": int((c == r).sum()),
     }

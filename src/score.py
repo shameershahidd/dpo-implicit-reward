@@ -29,7 +29,7 @@ def tokenize_pair(row, tok):
     for side in ("chosen", "rejected"):
         full = _tokenize(tok, row["prompt"] + row[side], tools=None)["input_ids"]
         # a response that starts with a newline can merge with the newline that ends the prompt into one token
-        # TRL only logs a warning and cuts at the prompt length anyway, so we do the same and record it
+        # trl only logs a warning and cuts at the prompt length anyway, so we do the same and record it
         out["prefix_mismatch"] |= full[:len(prompt_ids)] != prompt_ids
         out[side + "_ids"] = full[len(prompt_ids):]
     return out

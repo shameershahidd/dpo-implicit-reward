@@ -87,7 +87,7 @@ def test_our_completion_tokens_are_the_ones_dpotrainer_uses(cfg, dpo_trainer):
 
 
 def test_fresh_adapter_gives_zero_implicit_reward(cfg):
-    # check a: LoRA B starts at zero, so the model equals the reference and every log ratio is 0, every pair a tie
+    # check a: lora b starts at zero, so the model equals the reference and every log ratio is 0, every pair a tie
     tok = load_tokenizer(cfg["model_name"])
     base = AutoModelForCausalLM.from_pretrained(cfg["model_name"], dtype=torch.float32)
     model = get_peft_model(base, make_lora_config("CAUSAL_LM"))

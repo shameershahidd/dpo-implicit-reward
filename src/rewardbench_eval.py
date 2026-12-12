@@ -144,7 +144,7 @@ def main():
     frames = {name: read_scores(tier_dir, name) for name in runs}
     ids = frames["rm"]["id"].tolist()
     assert all(df["id"].tolist() == ids for df in frames.values()), "models were scored on different pairs"
-    # pairs where the prompt and response tokens merged at the boundary, scored the way TRL would score them
+    # pairs where the prompt and response tokens merged at the boundary, scored the way trl would score them
     mismatch = frames["rm"]["prefix_mismatch"].to_numpy()
     report = {"tier": cfg["tier"], "pairs": len(ids), "best_beta_on_validation": best["beta"],
               "prefix_mismatch_pairs_by_category": frames["rm"].groupby("category")["prefix_mismatch"].sum().astype(int).to_dict(),
